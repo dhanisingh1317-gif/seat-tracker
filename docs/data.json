@@ -1,5 +1,5 @@
 {
- "changed": "2026-11-20T17:14:56.123579+00:00",
+ "changed": "2026-11-26T19:49:54.253827+00:00",
  "rows": [
   {
    "format": "CENT@HOME",
@@ -7,7 +7,7 @@
    "region": "LAZIO",
    "city": "ROMA",
    "deadline": "20/11/2026",
-   "seats": "0",
+   "seats": "9",
    "state": "BOOKINGS CLOSED",
    "date": "26/11/2026",
    "open": false
@@ -18,7 +18,7 @@
    "region": "LOMBARDIA",
    "city": "MILANO",
    "deadline": "20/11/2026",
-   "seats": "0",
+   "seats": "11",
    "state": "BOOKINGS CLOSED",
    "date": "26/11/2026",
    "open": false
@@ -76,6 +76,17 @@
    "seats": "---",
    "state": "NOT LONGER AVAILABLE",
    "date": "17/12/2026",
+   "open": false
+  },
+  {
+   "format": "CENT@HOME",
+   "university": "Sapienza Università di Roma",
+   "region": "LAZIO",
+   "city": "ROMA",
+   "deadline": "06/01/2027",
+   "seats": "---",
+   "state": "NOT LONGER AVAILABLE",
+   "date": "12/01/2027",
    "open": false
   }
  ]
