@@ -1,61 +1,6 @@
 {
- "changed": "2026-11-26T19:49:54.253827+00:00",
+ "changed": "2026-11-27T02:28:12.141618+00:00",
  "rows": [
-  {
-   "format": "CENT@HOME",
-   "university": "Sapienza Università di Roma",
-   "region": "LAZIO",
-   "city": "ROMA",
-   "deadline": "20/11/2026",
-   "seats": "9",
-   "state": "BOOKINGS CLOSED",
-   "date": "26/11/2026",
-   "open": false
-  },
-  {
-   "format": "CENT@HOME",
-   "university": "Politecnico di Milano",
-   "region": "LOMBARDIA",
-   "city": "MILANO",
-   "deadline": "20/11/2026",
-   "seats": "11",
-   "state": "BOOKINGS CLOSED",
-   "date": "26/11/2026",
-   "open": false
-  },
-  {
-   "format": "CENT@HOME",
-   "university": "Università degli studi di Padova",
-   "region": "VENETO",
-   "city": "PADOVA",
-   "deadline": "20/11/2026",
-   "seats": "0",
-   "state": "BOOKINGS CLOSED",
-   "date": "26/11/2026",
-   "open": false
-  },
-  {
-   "format": "CENT@HOME",
-   "university": "Università degli studi di Teramo",
-   "region": "ABRUZZO",
-   "city": "TERAMO",
-   "deadline": "20/11/2026",
-   "seats": "0",
-   "state": "BOOKINGS CLOSED",
-   "date": "26/11/2026",
-   "open": false
-  },
-  {
-   "format": "CENT@HOME",
-   "university": "Università Ca' Foscari Venezia",
-   "region": "VENETO",
-   "city": "VENEZIA",
-   "deadline": "20/11/2026",
-   "seats": "0",
-   "state": "BOOKINGS CLOSED",
-   "date": "26/11/2026",
-   "open": false
-  },
   {
    "format": "CENT@HOME",
    "university": "Sapienza Università di Roma",
