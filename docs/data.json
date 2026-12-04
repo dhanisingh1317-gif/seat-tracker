@@ -1,5 +1,5 @@
 {
- "changed": "2026-12-01T23:41:35.480146+00:00",
+ "changed": "2026-12-04T19:00:07.611825+00:00",
  "rows": [
   {
    "format": "CENT@HOME",
@@ -17,6 +17,17 @@
    "university": "Politecnico di Milano",
    "region": "LOMBARDIA",
    "city": "MILANO",
+   "deadline": "11/12/2026",
+   "seats": "---",
+   "state": "NOT LONGER AVAILABLE",
+   "date": "17/12/2026",
+   "open": false
+  },
+  {
+   "format": "CENT@HOME",
+   "university": "Università degli studi di Padova",
+   "region": "VENETO",
+   "city": "PADOVA",
    "deadline": "11/12/2026",
    "seats": "---",
    "state": "NOT LONGER AVAILABLE",
