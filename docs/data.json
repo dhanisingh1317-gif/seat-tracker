@@ -1,5 +1,5 @@
 {
- "changed": "2026-12-17T15:38:03.214226+00:00",
+ "changed": "2026-12-17T19:57:57.404592+00:00",
  "rows": [
   {
    "format": "CENT@HOME",
@@ -7,7 +7,7 @@
    "region": "LAZIO",
    "city": "ROMA",
    "deadline": "11/12/2026",
-   "seats": "4",
+   "seats": "9",
    "state": "BOOKINGS CLOSED",
    "date": "17/12/2026",
    "open": false
@@ -18,7 +18,7 @@
    "region": "LOMBARDIA",
    "city": "MILANO",
    "deadline": "11/12/2026",
-   "seats": "0",
+   "seats": "23",
    "state": "BOOKINGS CLOSED",
    "date": "17/12/2026",
    "open": false
@@ -40,7 +40,7 @@
    "region": "VENETO",
    "city": "VENEZIA",
    "deadline": "11/12/2026",
-   "seats": "0",
+   "seats": "1",
    "state": "BOOKINGS CLOSED",
    "date": "17/12/2026",
    "open": false
