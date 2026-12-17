@@ -1,5 +1,5 @@
 {
- "changed": "2026-12-16T14:53:46.762250+00:00",
+ "changed": "2026-12-17T15:38:03.214226+00:00",
  "rows": [
   {
    "format": "CENT@HOME",
@@ -7,7 +7,7 @@
    "region": "LAZIO",
    "city": "ROMA",
    "deadline": "11/12/2026",
-   "seats": "0",
+   "seats": "4",
    "state": "BOOKINGS CLOSED",
    "date": "17/12/2026",
    "open": false
