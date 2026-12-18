@@ -1,5 +1,5 @@
 {
- "changed": "2026-12-17T23:28:23.283999+00:00",
+ "changed": "2026-12-18T08:46:11.840117+00:00",
  "rows": [
   {
    "format": "CENT@HOME",
@@ -17,6 +17,17 @@
    "university": "Politecnico di Milano",
    "region": "LOMBARDIA",
    "city": "MILANO",
+   "deadline": "06/01/2027",
+   "seats": "---",
+   "state": "NOT LONGER AVAILABLE",
+   "date": "12/01/2027",
+   "open": false
+  },
+  {
+   "format": "CENT@HOME",
+   "university": "Università degli studi di Brescia",
+   "region": "LOMBARDIA",
+   "city": "BRESCIA",
    "deadline": "06/01/2027",
    "seats": "---",
    "state": "NOT LONGER AVAILABLE",
