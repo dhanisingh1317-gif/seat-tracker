@@ -1,5 +1,5 @@
 {
- "changed": "2026-12-22T11:52:44.676173+00:00",
+ "changed": "2026-12-22T18:32:56.377056+00:00",
  "rows": [
   {
    "format": "CENT@HOME",
@@ -20,6 +20,17 @@
    "deadline": "06/01/2027",
    "seats": "---",
    "state": "NOT BOOKABLE",
+   "date": "12/01/2027",
+   "open": false
+  },
+  {
+   "format": "CENT@HOME",
+   "university": "Università degli studi di Padova",
+   "region": "VENETO",
+   "city": "PADOVA",
+   "deadline": "06/01/2027",
+   "seats": "---",
+   "state": "NOT LONGER AVAILABLE",
    "date": "12/01/2027",
    "open": false
   },
